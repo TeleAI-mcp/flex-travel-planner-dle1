@@ -1,2 +1,3 @@
-# flex-travel-planner-dle1
-Automated issue comment bot repository
+# Flex Travel Planner Dle1
+
+Automated issue comment bot repository.
